@@ -9,6 +9,10 @@
   <img src="preview.png" alt="Complete Fairness Time Machine" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3865636190"><img src="https://img.shields.io/badge/Steam_%E5%88%9B%E6%84%8F%E5%B7%A5%E5%9D%8A-%E8%AE%A2%E9%98%85-2a475e?style=for-the-badge" alt="Steam 创意工坊: 订阅"></a>
+</p>
+
 <h3 align="center">各位幸存者，隆重推出：Complete Fairness Time Machine</h3>
 
 ## 在线的人越少，游戏里的时间过得越慢。
@@ -81,3 +85,9 @@ local normalMinutesPerDay = getGameTime():getMinutesPerDay() * speed
 ## 开发
 
 - `lua tests/run.lua` 只测试规则本身。
+
+---
+
+- [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3865636190)
+- 创意工坊 ID：`3865636190`
+- 模组 ID：`CompleteFairnessTimeMachine`

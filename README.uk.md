@@ -9,6 +9,10 @@
   <img src="preview.png" alt="Complete Fairness Time Machine" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3865636190"><img src="https://img.shields.io/badge/Steam_%D0%9C%D0%B0%D0%B9%D1%81%D1%82%D0%B5%D1%80%D0%BD%D1%8F-%D0%9F%D1%96%D0%B4%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B8%D1%81%D1%8F-2a475e?style=for-the-badge" alt="Майстерня Steam: підписатися"></a>
+</p>
+
 <h3 align="center">Шановні вцілілі, представляємо: Complete Fairness Time Machine</h3>
 
 ## Що менше гравців онлайн, то повільніше минає час у грі.
@@ -81,3 +85,9 @@ local normalMinutesPerDay = getGameTime():getMinutesPerDay() * speed
 ## Розробка
 
 - `lua tests/run.lua` перевіряє лише самі правила.
+
+---
+
+- [Майстерня Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865636190)
+- ID у Майстерні: `3865636190`
+- ID мода: `CompleteFairnessTimeMachine`

@@ -9,6 +9,10 @@
   <img src="preview.png" alt="Complete Fairness Time Machine" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3865636190"><img src="https://img.shields.io/badge/Steam_Workshop-Subscribe-2a475e?style=for-the-badge" alt="Steam Workshop: Subscribe"></a>
+</p>
+
 <h3 align="center">Survivors, we present: Complete Fairness Time Machine</h3>
 
 ## The fewer players are online, the slower the in-game time passes.
@@ -81,3 +85,9 @@ local normalMinutesPerDay = getGameTime():getMinutesPerDay() * speed
 ## Development
 
 - `lua tests/run.lua` tests the rules alone.
+
+---
+
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865636190)
+- Workshop ID: `3865636190`
+- Mod ID: `CompleteFairnessTimeMachine`
