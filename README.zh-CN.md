@@ -56,6 +56,5 @@ local normalMinutesPerDay = getGameTime():getMinutesPerDay() * speed
 ## 开发
 
 - `lua tests/run.lua` 只测试规则本身。
-- `tests/game` 里是在真实游戏中运行的测试，配合 [pz-dev](https://github.com/swinzy/pzdev-cli) 使用。`server.lua` 不需要客户端，其他的需要桌面环境。
 
 许可证：代码和文字用 [MIT](LICENSE)。logo、海报和图标不在其内，见 [LICENSE-ARTWORK.md](LICENSE-ARTWORK.md)。
