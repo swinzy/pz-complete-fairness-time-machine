@@ -9,9 +9,13 @@
   <img src="preview.png" alt="Complete Fairness Time Machine" width="240">
 </p>
 
+<h3 align="center">Survivors, we present: Complete Fairness Time Machine</h3>
+
 ## The fewer players are online, the slower the in-game time passes.
 
-A Project Zomboid mod for multiplayer servers (Build 42, 42.23.0 or newer), so that the world does not run ahead of friends who are away. The server and every player need it. In single player it does nothing.
+Your friends have jobs. You have a server. While they were at work, you lived through two winters, ate all the tinned food and named a cow after each of them. Is that fair? We held a meeting about it. It is not. Complete Fairness Time Machine slows the clock down whenever somebody is missing, so that nobody comes back to a world that has moved on without them. It cannot take you to the past. It can take you to the future, but only at the speed your friends have earned.
+
+## Our rates
 
 With the default settings and a Day Length of 90 minutes:
 
@@ -22,25 +26,46 @@ With the default settings and a Day Length of 90 minutes:
 | 3 | 75% | 2 hours |
 | 4 or more | 100% | 90 minutes |
 
-## Sandbox options
+## What you get
 
-- **Players for 100% speed** (default 4): with this many players, a day takes as long as set in Day Length.
-- **Curve** (default linear), with x = players online / players for 100%:
-  - linear: x
-  - quadratic: x²
-  - cubic: x³
-  - exponential: each missing player halves the speed
-- **Allow more than 100%** (default off): the curve goes on when more players are online.
+- **Longer days.** Some of us have asked for this for years.
+- **Equal working hours.** Reading, researching recipes, exercise, cooking and thawing take as long in real time as ever, however many players are online. Being alone is neither a shortcut nor a punishment.
+- **A longer shelf life.** Hunger, thirst, crops, food rot and fuel follow the clock, so they slow down too. Your lettuce has never been so relaxed.
+- **Undisturbed nights.** While everyone sleeps, the fast forward is as fast as without the mod. We do not bill for sleep.
+- **A minute of goodwill.** A player who joins counts at once. One who leaves counts for another minute, because a bad connection is not a resignation.
 
-A day always takes between 15 minutes and 24 hours.
+## What you do not get
 
-## Good to know
+- **A head start.** Playing alone at 3 AM no longer brings winter any sooner for everybody else.
+- **Slower zombies.** They are not on our payroll.
+- **Your youth back.** The machine has one direction. We have asked engineering.
+- **Anything at all in single player.** Attendance there is always 100%. Well done.
 
-- Everything that follows the clock slows down too: hunger, thirst, crops, food rot, fuel of generators and fires.
-- Reading, researching recipes, exercise, cooking (with the timers of ovens and microwaves) and thawing do not: they take as long in real time as with the server's own Day Length. So they take less in-game time while the clock is slow.
-- Freezing, and food in a freezer without power, follow the slow clock.
-- A player who joins counts at once. One who leaves counts for another minute, so that a bad connection does not change the speed.
-- While everyone sleeps, the game's fast forward is as fast as without the mod.
+## The small print
+
+- For Build 42 (42.23.0 or newer). Multiplayer.
+- The server and every player need the mod.
+- Sandbox options: how many players make 100% (default 4), the curve (linear by default, or quadratic, cubic, exponential for stricter management), and whether more players may make time pass even faster than 100% (default no).
+- A day always takes between 15 minutes and 24 hours. Requests for longer days have been forwarded to the planet.
+- Freezing, and food in a freezer without power, follow the slow clock. Physics has declined to comment.
+- English and Simplified Chinese.
+- Other mods can read the current speed. The instructions are with the source code.
+
+Take your time. We have made more of it.\
+*Complete Fairness Time Machine. Nobody gets left behind. Not by the clock, anyway.*
+
+It is a trade secret, but after careful consideration, we have decided to make this product open source. Get your very own Complete Fairness Time Machine source code here: [github.com/swinzy/pz-complete-fairness-time-machine](https://github.com/swinzy/pz-complete-fairness-time-machine). Licence: [MIT](LICENSE), except for the pictures: [LICENSE-ARTWORK.md](LICENSE-ARTWORK.md). We have absolutely not been coerced by zombies.
+
+---
+
+## The curves
+
+With x = players online / players for 100%:
+
+- linear: x
+- quadratic: x²
+- cubic: x³
+- exponential: each missing player halves the speed
 
 ## For other mods
 
@@ -56,5 +81,3 @@ local normalMinutesPerDay = getGameTime():getMinutesPerDay() * speed
 ## Development
 
 - `lua tests/run.lua` tests the rules alone.
-
-Licence: [MIT](LICENSE) for the code and the texts. The logo, poster and icon are not: see [LICENSE-ARTWORK.md](LICENSE-ARTWORK.md).
