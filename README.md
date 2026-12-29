@@ -1,5 +1,14 @@
 # Complete Fairness Time Machine
 
+<p align="center">
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="README.uk.md">Українська</a>
+</p>
+
+<p align="center">
+  <img src="preview.png" alt="Complete Fairness Time Machine" width="240">
+</p>
+
 ## The fewer players are online, the slower the in-game time passes.
 
 A Project Zomboid mod for multiplayer servers (Build 42, 42.23.0 or newer), so that the world does not run ahead of friends who are away. The server and every player need it. In single player it does nothing.
@@ -49,4 +58,4 @@ local normalMinutesPerDay = getGameTime():getMinutesPerDay() * speed
 - `lua tests/run.lua` tests the rules alone.
 - `tests/game` holds tests in the real game for [pz-dev](https://github.com/swinzy/pzdev-cli). `server.lua` needs no client, the others need a desktop.
 
-Licence: [MIT](LICENSE)
+Licence: [MIT](LICENSE) for the code and the texts. The logo, poster and icon are not: see [LICENSE-ARTWORK.md](LICENSE-ARTWORK.md).

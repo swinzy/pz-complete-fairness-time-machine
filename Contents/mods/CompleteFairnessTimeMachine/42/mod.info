@@ -1,6 +1,8 @@
 name=Complete Fairness Time Machine
 id=CompleteFairnessTimeMachine
 description=The fewer players are online, the slower the in-game time passes.
+poster=poster.png
+icon=icon.png
 author=Stephen Zhang
 modversion=0.1.0
 versionMin=42.23.0
