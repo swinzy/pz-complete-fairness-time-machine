@@ -1,0 +1,13 @@
+{
+    "Sandbox_CompleteFairnessTimeMachine": "Complete Fairness Time Machine",
+    "Sandbox_CompleteFairnessTimeMachine_FullSpeedPlayers": "多少人算 100%",
+    "Sandbox_CompleteFairnessTimeMachine_FullSpeedPlayers_tooltip": "在线达到这个人数时，一天的长度就是“一天长度”里的设置。",
+    "Sandbox_CompleteFairnessTimeMachine_Curve": "曲线",
+    "Sandbox_CompleteFairnessTimeMachine_Curve_tooltip": "人不齐时，时间变慢的程度。",
+    "Sandbox_CompleteFairnessTimeMachine_Curve_option1": "线性",
+    "Sandbox_CompleteFairnessTimeMachine_Curve_option2": "二次方",
+    "Sandbox_CompleteFairnessTimeMachine_Curve_option3": "三次方",
+    "Sandbox_CompleteFairnessTimeMachine_Curve_option4": "指数",
+    "Sandbox_CompleteFairnessTimeMachine_AllowFaster": "允许超过 100%",
+    "Sandbox_CompleteFairnessTimeMachine_AllowFaster_tooltip": "人更多时，时间过得更快。"
+}

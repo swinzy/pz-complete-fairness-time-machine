@@ -1,0 +1,13 @@
+{
+    "Sandbox_CompleteFairnessTimeMachine": "Complete Fairness Time Machine",
+    "Sandbox_CompleteFairnessTimeMachine_FullSpeedPlayers": "Players for 100% speed",
+    "Sandbox_CompleteFairnessTimeMachine_FullSpeedPlayers_tooltip": "With this many players online, a day takes as long as set in Day Length.",
+    "Sandbox_CompleteFairnessTimeMachine_Curve": "Curve",
+    "Sandbox_CompleteFairnessTimeMachine_Curve_tooltip": "How strongly time slows down when players are missing.",
+    "Sandbox_CompleteFairnessTimeMachine_Curve_option1": "Linear",
+    "Sandbox_CompleteFairnessTimeMachine_Curve_option2": "Quadratic",
+    "Sandbox_CompleteFairnessTimeMachine_Curve_option3": "Cubic",
+    "Sandbox_CompleteFairnessTimeMachine_Curve_option4": "Exponential",
+    "Sandbox_CompleteFairnessTimeMachine_AllowFaster": "Allow more than 100%",
+    "Sandbox_CompleteFairnessTimeMachine_AllowFaster_tooltip": "Time passes even faster with more players."
+}

@@ -1,0 +1,29 @@
+VERSION = 1,
+
+option CompleteFairnessTimeMachine.FullSpeedPlayers
+{
+	type = integer,
+	min = 1,
+	max = 100,
+	default = 4,
+	page = CompleteFairnessTimeMachine,
+	translation = CompleteFairnessTimeMachine_FullSpeedPlayers,
+}
+
+option CompleteFairnessTimeMachine.Curve
+{
+	type = enum,
+	numValues = 4,
+	default = 1,
+	page = CompleteFairnessTimeMachine,
+	translation = CompleteFairnessTimeMachine_Curve,
+	valueTranslation = CompleteFairnessTimeMachine_Curve,
+}
+
+option CompleteFairnessTimeMachine.AllowFaster
+{
+	type = boolean,
+	default = false,
+	page = CompleteFairnessTimeMachine,
+	translation = CompleteFairnessTimeMachine_AllowFaster,
+}
